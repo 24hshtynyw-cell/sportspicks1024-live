@@ -1,0 +1,16 @@
+{
+  "updatedAt": "Dec 5, 2026 · 10:37 PM ET",
+  "kicker": "SUN DEC 6 · 1 PARLAY · +249",
+  "title": "Four-leg parlay",
+  "note": "One parlay. The slip shows +190 crossed out and +249 with a 30% boost. Not four singles. No stake on the slip, so units are not booked. Not graded.",
+  "legs": [
+    { "label": "Jerry Jeudy · 15+ receiving · Bengals at Browns · 1:00 PM", "mark": "LEG" },
+    { "label": "Tee Higgins · 30+ receiving · Bengals at Browns · 1:00 PM", "mark": "LEG" },
+    { "label": "Khalil Shakir · 20+ receiving · Bills at Patriots · 4:25 PM", "mark": "LEG" },
+    { "label": "Hunter Henry · 15+ receiving · Bills at Patriots · 4:25 PM", "mark": "LEG" }
+  ],
+  "sides": [
+    { "kicker": "NFL DESK", "title": "Sunday parlay", "body": "Jeudy, Higgins, Shakir, Henry. +249. One ticket.", "href": "/nfl", "link": "NFL desk" },
+    { "kicker": "COLLEGE DESK", "title": "Saturday still open", "body": "Miami and Georgia at +112. Not graded.", "href": "/cfb", "link": "College desk" }
+  ]
+}

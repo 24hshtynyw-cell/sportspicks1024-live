@@ -1,17 +1,17 @@
 {
-  "updatedAt": "Dec 6, 2026 · 6:22 PM ET",
-  "kicker": "SUN DEC 6 · 1 PARLAY · +249",
-  "title": "Four-leg parlay",
-  "note": "One parlay. The slip shows +190 crossed out and +249 with a 30% boost. Not four singles. No stake on the slip, so units are not booked. Not graded. Printed starts 1:00 PM and 4:25 PM PASSED · live score N/A — NOT VERIFIED. Official card unchanged.",
+  "updatedAt": "Dec 6, 2026 · 9:00 PM ET",
+  "kicker": "SUN DEC 6 · 1 PARLAY · HIGGINS VOID",
+  "title": "Higgins void",
+  "note": "One parlay. Owner void: Tee Higgins. Jeudy is 10+ receiving, not 15+. Shakir 20+ and Henry 15+ stay. Not three singles. The slip showed +190 crossed out and +249 with a 30% boost. That price is not rebooked. No stake, so units are not booked. Not graded. Printed starts passed. Live score N/A — NOT VERIFIED.",
   "legs": [
-    { "label": "Jerry Jeudy · 15+ receiving · Bengals at Browns · PRINTED 1:00 PM PASSED · live score N/A — NOT VERIFIED", "mark": "LEG" },
-    { "label": "Tee Higgins · 30+ receiving · Bengals at Browns · PRINTED 1:00 PM PASSED · live score N/A — NOT VERIFIED", "mark": "LEG" },
+    { "label": "Jerry Jeudy · 10+ receiving · Bengals at Browns · PRINTED 1:00 PM PASSED · live score N/A — NOT VERIFIED", "mark": "LEG" },
+    { "label": "Tee Higgins · 30+ receiving · VOID", "mark": "VOID" },
     { "label": "Khalil Shakir · 20+ receiving · Bills at Patriots · PRINTED 4:25 PM PASSED · live score N/A — NOT VERIFIED", "mark": "LEG" },
     { "label": "Hunter Henry · 15+ receiving · Bills at Patriots · PRINTED 4:25 PM PASSED · live score N/A — NOT VERIFIED", "mark": "LEG" }
   ],
   "sides": [
-    { "kicker": "NFL DESK", "title": "Sunday parlay", "body": "Jeudy, Higgins, Shakir, Henry. +249. One ticket. Printed starts passed. Official card unchanged.", "href": "/nfl", "link": "NFL desk" },
-    { "kicker": "COLLEGE DESK", "title": "Saturday still open", "body": "Miami and Georgia at +112. Not graded.", "href": "/cfb", "link": "College desk" }
+    { "kicker": "NFL DESK", "title": "Sunday parlay", "body": "Higgins void. Jeudy 10+, Shakir 20+, Henry 15+. One ticket. Printed +249 is not rebooked.", "href": "/nfl", "link": "NFL desk" },
+    { "kicker": "COLLEGE DESK", "title": "Saturday parlay lost", "body": "Wake Forest 34, Miami 31. Georgia 34, Texas 17. Units not booked.", "href": "/cfb", "link": "College desk" }
   ],
   "command": {
     "nextGameStart": "printed slate complete — no remaining printed starts"

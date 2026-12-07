@@ -1,19 +1,18 @@
 {
-  "updatedAt": "Dec 6, 2026 · 9:00 PM ET",
-  "kicker": "SUN DEC 6 · 1 PARLAY · HIGGINS VOID",
-  "title": "Higgins void",
-  "note": "One parlay. Owner void: Tee Higgins. Jeudy is 10+ receiving, not 15+. Shakir 20+ and Henry 15+ stay. Not three singles. The slip showed +190 crossed out and +249 with a 30% boost. That price is not rebooked. No stake, so units are not booked. Not graded. Printed starts passed. Live score N/A — NOT VERIFIED.",
+  "updatedAt": "Dec 6, 2026 · 11:01 PM ET",
+  "kicker": "MON DEC 7 · 1 PARLAY · +320",
+  "title": "3-pick parlay",
+  "note": "One SGP. Not three singles. Cowboys at Seahawks, Monday 8:15 PM ET. Price +320. No stake on the photo, so units are not booked. Not graded.",
   "legs": [
-    { "label": "Jerry Jeudy · 10+ receiving · Bengals at Browns · PRINTED 1:00 PM PASSED · live score N/A — NOT VERIFIED", "mark": "LEG" },
-    { "label": "Tee Higgins · 30+ receiving · VOID", "mark": "VOID" },
-    { "label": "Khalil Shakir · 20+ receiving · Bills at Patriots · PRINTED 4:25 PM PASSED · live score N/A — NOT VERIFIED", "mark": "LEG" },
-    { "label": "Hunter Henry · 15+ receiving · Bills at Patriots · PRINTED 4:25 PM PASSED · live score N/A — NOT VERIFIED", "mark": "LEG" }
+    { "label": "Javonte Williams · 74+ rushing and receiving yards · Cowboys", "mark": "LEG" },
+    { "label": "Brandon Aubrey · 6+ kicking points · Cowboys", "mark": "LEG" },
+    { "label": "A.J. Barner · under 25.5 receiving yards · Seahawks", "mark": "LEG" }
   ],
   "sides": [
-    { "kicker": "NFL DESK", "title": "Sunday parlay", "body": "Higgins void. Jeudy 10+, Shakir 20+, Henry 15+. One ticket. Printed +249 is not rebooked.", "href": "/nfl", "link": "NFL desk" },
+    { "kicker": "NFL DESK", "title": "Sunday still open", "body": "Higgins void. Jeudy 10+, Shakir 20+, Henry 15+. One ticket. Not graded. Live score N/A — NOT VERIFIED.", "href": "/nfl", "link": "NFL desk" },
     { "kicker": "COLLEGE DESK", "title": "Saturday parlay lost", "body": "Wake Forest 34, Miami 31. Georgia 34, Texas 17. Units not booked.", "href": "/cfb", "link": "College desk" }
   ],
   "command": {
-    "nextGameStart": "printed slate complete — no remaining printed starts"
+    "nextGameStart": "2026-12-07T20:15:00-05:00"
   }
 }

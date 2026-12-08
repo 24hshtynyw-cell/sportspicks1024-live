@@ -2,13 +2,13 @@
   "updatedAt": "Dec 7, 2026 · 11:15 PM ET",
   "kicker": "MON DEC 7 · GRADED · LOSS",
   "title": "3-pick lost",
-  "note": "One ticket. Seahawks 36, Cowboys 10. Williams 46 combined. Aubrey 4 kicking points. Barner 34 receiving. No stake on the photo, so units are not booked. Last week is off this board.",
+  "note": "One ticket. Seahawks 36, Cowboys 10. Williams 46 combined. Aubrey 4 kicking points. Barner 34 receiving. No stake on the photo, so units are not booked.",
   "legs": [
     { "label": "Javonte Williams · 46 rush and receiving · needed 74+", "mark": "LOSS" },
     { "label": "Brandon Aubrey · 4 kicking points · needed 6+", "mark": "LOSS" },
     { "label": "A.J. Barner · 34 receiving · under 25.5 missed", "mark": "LOSS" }
   ],
   "sides": [
-    { "kicker": "DESK", "title": "Board is clear", "body": "No official play is posted. Week 13 is in the library. Grades are on Results.", "href": "/results", "link": "Results" }
+    { "kicker": "DESK", "title": "Board is clear", "body": "No official play is posted. Grades are on Results.", "href": "/results", "link": "Results" }
   ]
 }

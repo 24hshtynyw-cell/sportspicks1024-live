@@ -1,14 +1,17 @@
 {
-  "updatedAt": "Dec 7, 2026 · 11:15 PM ET",
-  "kicker": "MON DEC 7 · GRADED · LOSS",
-  "title": "3-pick lost",
-  "note": "One ticket. Seahawks 36, Cowboys 10. Williams 46 combined. Aubrey 4 kicking points. Barner 34 receiving. No stake on the photo, so units are not booked.",
+  "updatedAt": "Dec 9, 2026 · 5:20 PM ET",
+  "kicker": "THU DEC 10 · 1 PARLAY · +272",
+  "title": "3-pick parlay",
+  "note": "One SGP. Not three singles. Vikings at Patriots, Thursday 8:15 PM ET. Price +272. No stake on the photo, so units are not booked. Not graded.",
   "legs": [
-    { "label": "Javonte Williams · 46 rush and receiving · needed 74+", "mark": "LOSS" },
-    { "label": "Brandon Aubrey · 4 kicking points · needed 6+", "mark": "LOSS" },
-    { "label": "A.J. Barner · 34 receiving · under 25.5 missed", "mark": "LOSS" }
+    { "label": "Mack Hollins · 31+ receiving yards", "mark": "LEG" },
+    { "label": "Justin Jefferson · 7+ receptions", "mark": "LEG" },
+    { "label": "Tommy DeVito · over 0.5 passing touchdowns", "mark": "LEG" }
   ],
   "sides": [
-    { "kicker": "DESK", "title": "Board is clear", "body": "No official play is posted. Grades are on Results.", "href": "/results", "link": "Results" }
-  ]
+    { "kicker": "DESK", "title": "Monday is graded", "body": "The 3-pick lost. Seahawks 36, Cowboys 10. Units not booked.", "href": "/results", "link": "Results" }
+  ],
+  "command": {
+    "nextGameStart": "2026-12-10T20:15:00-05:00"
+  }
 }

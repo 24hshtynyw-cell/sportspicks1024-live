@@ -1,15 +1,14 @@
 {
-  "updatedAt": "Dec 9, 2026 · 5:20 PM ET",
-  "kicker": "THU DEC 10 · 1 PARLAY · +272",
-  "title": "3-pick parlay",
-  "note": "One SGP. Not three singles. Vikings at Patriots, Thursday 8:15 PM ET. Price +272. No stake on the photo, so units are not booked. Not graded.",
+  "updatedAt": "Dec 12, 2026 · 4:40 AM ET",
+  "kicker": "THU DEC 10 · PAID · PENDING",
+  "title": "Winible card",
+  "note": "Selection locked until it settles or a buyer code is entered.",
+  "tier": "paid",
   "legs": [
-    { "label": "Mack Hollins · 31+ receiving yards", "mark": "LEG" },
-    { "label": "Justin Jefferson · 7+ receptions", "mark": "LEG" },
-    { "label": "Tommy DeVito · over 0.5 passing touchdowns", "mark": "LEG" }
+    { "label": "NFL parlay · Vikings at Patriots · Thu 8:15 PM ET", "mark": "LOCKED" }
   ],
   "sides": [
-    { "kicker": "DESK", "title": "Monday is graded", "body": "The 3-pick lost. Seahawks 36, Cowboys 10. Units not booked.", "href": "/results", "link": "Results" }
+    { "kicker": "DESK", "title": "Record", "body": "Settled plays stay public. Pending paid cards do not.", "href": "/results", "link": "Results" }
   ],
   "command": {
     "nextGameStart": "2026-12-10T20:15:00-05:00"

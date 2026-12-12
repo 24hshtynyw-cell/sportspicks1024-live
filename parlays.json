@@ -1,0 +1,30 @@
+{
+  "updatedAt": "Dec 12, 2026 · 4:52 AM ET",
+  "source": "https://www.winible.com/sportspicks1024",
+  "parlays": [
+    {
+      "id": "sun13-nfl",
+      "title": "Sunday 4-Leg Parlay: Evans, Dell, Hall, Szmyt (+240)",
+      "when": "Sunday, Dec 13",
+      "odds": "+240",
+      "names": ["Evans", "Dell", "Hall", "Szmyt"],
+      "propLines": null,
+      "stake": null,
+      "status": "pending",
+      "locked": true,
+      "url": "https://www.winible.com/post/1660235103604855587"
+    },
+    {
+      "id": "thu10-nfl",
+      "title": "TNF SGP: Vikings @ Patriots 3-Leg Parlay (+272)",
+      "when": "Thu Dec 10 · 8:15 PM ET",
+      "odds": "+272",
+      "names": ["Hollins", "Jefferson", "DeVito"],
+      "propLines": "31+ receiving, 7+ receptions, over 0.5 passing touchdowns",
+      "stake": null,
+      "status": "pending",
+      "locked": true,
+      "url": "https://www.winible.com/post/1659407612128547638"
+    }
+  ]
+}

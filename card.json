@@ -1,16 +1,14 @@
 {
-  "updatedAt": "Dec 12, 2026 · 4:40 AM ET",
-  "kicker": "THU DEC 10 · PAID · PENDING",
-  "title": "Winible card",
-  "note": "Selection locked until it settles or a buyer code is entered.",
+  "updatedAt": "Dec 12, 2026 · 4:52 AM ET",
+  "kicker": "SUN DEC 13 · 4-LEG · +240",
+  "title": "Evans, Dell, Hall, Szmyt",
+  "note": "One parlay. Not four singles. Price +240 is the Winible title. Prop lines are locked on the post. No stake, so units are not booked.",
   "tier": "paid",
+  "winibleUrl": "https://www.winible.com/post/1660235103604855587",
   "legs": [
-    { "label": "NFL parlay · Vikings at Patriots · Thu 8:15 PM ET", "mark": "LOCKED" }
+    { "label": "Sunday 4-leg parlay · Evans, Dell, Hall, Szmyt · +240", "mark": "LOCKED" }
   ],
   "sides": [
-    { "kicker": "DESK", "title": "Record", "body": "Settled plays stay public. Pending paid cards do not.", "href": "/results", "link": "Results" }
-  ],
-  "command": {
-    "nextGameStart": "2026-12-10T20:15:00-05:00"
-  }
+    { "kicker": "WINIBLE", "title": "Thursday parlay still open", "body": "Vikings at Patriots, 3-leg, +272. Prop lines stay on that Winible post.", "href": "/results", "link": "Results" }
+  ]
 }

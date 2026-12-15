@@ -1,14 +1,13 @@
 {
-  "updatedAt": "Dec 12, 2026 · 6:16 PM ET",
-  "kicker": "SUN DEC 13 · 4-LEG · +240",
-  "title": "Evans, Dell, Hall, Szmyt",
-  "note": "One parlay. Not four singles. Price +240 is the Winible title. Prop lines are locked on the post. No stake, so units are not booked.",
-  "tier": "paid",
-  "winibleUrl": "https://www.winible.com/post/1660235103604855587",
+  "updatedAt": "Dec 14, 2026 · 11:40 PM ET",
+  "kicker": "DESK",
+  "title": "No current card",
+  "note": "Last week is off the front. Nothing new is posted. Grades stay on Results.",
+  "tier": "free",
   "legs": [
-    { "label": "Sunday 4-leg parlay · Evans, Dell, Hall, Szmyt · +240", "mark": "LOCKED" }
+    { "label": "No official play posted", "mark": "CLEAR" }
   ],
   "sides": [
-    { "kicker": "WINIBLE", "title": "Thursday parlay start passed", "body": "Vikings at Patriots, 3-leg, +272. PRINTED Thu Dec 10 · 8:15 PM ET PASSED · live score N/A — NOT VERIFIED. Prop lines stay on that Winible post.", "href": "/results", "link": "Results" }
+    { "kicker": "RECORD", "title": "Results", "body": "Settled tickets stay on the ledger. Last week is not reprinted here.", "href": "/results", "link": "Results" }
   ]
 }

@@ -1,13 +1,14 @@
 {
-  "updatedAt": "Dec 14, 2026 · 11:40 PM ET",
+  "updatedAt": "Dec 16, 2026 · 6:50 AM ET",
   "kicker": "DESK",
   "title": "No current card",
-  "note": "Last week is off the front. Nothing new is posted. Grades stay on Results.",
+  "note": "Last week is off the card. The Winible posts are linked below.",
   "tier": "free",
   "legs": [
     { "label": "No official play posted", "mark": "CLEAR" }
   ],
   "sides": [
-    { "kicker": "RECORD", "title": "Results", "body": "Settled tickets stay on the ledger. Last week is not reprinted here.", "href": "/results", "link": "Results" }
+    { "kicker": "WINIBLE", "title": "Storefront", "body": "The posts live on Winible. This page links them. It does not post new picks.", "href": "https://www.winible.com/sportspicks1024", "link": "Open Winible" },
+    { "kicker": "RECORD", "title": "Results", "body": "Settled tickets stay on the ledger.", "href": "/results", "link": "Results" }
   ]
 }

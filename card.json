@@ -1,14 +1,15 @@
 {
-  "updatedAt": "Dec 16, 2026 · 6:50 AM ET",
-  "kicker": "DESK",
-  "title": "No current card",
-  "note": "Last week is off the card. The Winible posts are linked below.",
-  "tier": "free",
+  "updatedAt": "Dec 17, 2026 · 12:10 AM ET",
+  "kicker": "THU DEC 17 · 4-LEG · +218",
+  "title": "Thursday, Dec 17 · 49ers at Chargers",
+  "note": "One 4-leg parlay. Price +218 is the Winible title. The legs are locked on the post. No stake, so units are not booked. Kickoff 8:15 PM ET.",
+  "tier": "paid",
+  "winibleUrl": "https://www.winible.com/post/1661967835586384118",
   "legs": [
-    { "label": "No official play posted", "mark": "CLEAR" }
+    { "label": "Thursday, Dec 17 · NFL 4-Leg Prediction", "mark": "LOCKED" }
   ],
   "sides": [
-    { "kicker": "WINIBLE", "title": "Storefront", "body": "The posts live on Winible. This page links them. It does not post new picks.", "href": "https://www.winible.com/sportspicks1024", "link": "Open Winible" },
-    { "kicker": "RECORD", "title": "Results", "body": "Settled tickets stay on the ledger.", "href": "/results", "link": "Results" }
+    { "kicker": "WINIBLE", "title": "Buy the card", "body": "The four legs stay on the Winible post.", "href": "https://www.winible.com/post/1661967835586384118", "link": "Open Winible" },
+    { "kicker": "RECORD", "title": "Results", "body": "Last week stays on the ledger.", "href": "/results", "link": "Results" }
   ]
 }

@@ -1,15 +1,16 @@
 {
-  "updatedAt": "Dec 17, 2026 · 12:10 AM ET",
-  "kicker": "THU DEC 17 · 4-LEG · +218",
-  "title": "Thursday, Dec 17 · 49ers at Chargers",
-  "note": "One 4-leg parlay. Price +218 is the Winible title. The legs are locked on the post. No stake, so units are not booked. Kickoff 8:15 PM ET.",
+  "updatedAt": "Dec 19, 2026 · 6:55 AM ET",
+  "kicker": "SAT DEC 19 · TWO PARLAYS",
+  "title": "Saturday, Dec 19",
+  "note": "CFB Playoffs 4-leg at +251. Saturday 5-leg at +204. Both prices are the Winible titles. Legs are locked. No stake, so units are not booked.",
   "tier": "paid",
-  "winibleUrl": "https://www.winible.com/post/1661967835586384118",
+  "winibleUrl": "https://www.winible.com/post/1662801803864986131",
   "legs": [
-    { "label": "Thursday, Dec 17 · NFL 4-Leg Prediction", "mark": "LOCKED" }
+    { "label": "Saturday, Dec 19 · CFB Playoff 4-Leg", "mark": "LOCKED" },
+    { "label": "Saturday, Dec 19 · 5-Leg Prediction", "mark": "LOCKED" }
   ],
   "sides": [
-    { "kicker": "WINIBLE", "title": "Buy the card", "body": "The four legs stay on the Winible post.", "href": "https://www.winible.com/post/1661967835586384118", "link": "Open Winible" },
-    { "kicker": "RECORD", "title": "Results", "body": "Last week stays on the ledger.", "href": "/results", "link": "Results" }
+    { "kicker": "WINIBLE", "title": "CFB Playoffs", "body": "4-leg at +251. The legs stay on the post.", "href": "https://www.winible.com/post/1662801803864986131", "link": "Open Winible" },
+    { "kicker": "WINIBLE", "title": "Saturday 5-pick", "body": "5-leg at +204. The legs stay on the post.", "href": "https://www.winible.com/post/1662336544070980356", "link": "Open Winible" }
   ]
 }
